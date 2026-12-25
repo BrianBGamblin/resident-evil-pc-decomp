@@ -498,7 +498,7 @@ copy of the game.
 
 - [Resident Evil for Sega Dreamcast](https://github.com/andruxaster/resident-evil-dreamcast-port)
   by andruxaster: Sega Dreamcast, GDI (GDEMU/Flycast) and CDI (CD-R) images.
-- [Resident Evil: Dreamcast Edition](https://github.com/BrianBGamblin/resident-evil-dreamcast-edition)
+- [Resident Evil 1: Ultimate Dreamcast Edition](https://github.com/BrianBGamblin/resident-evil-1-ultimate-dreamcast-edition)
   by Brian Gamblin: Sega Dreamcast, burned CD-R.
 
 ## License
